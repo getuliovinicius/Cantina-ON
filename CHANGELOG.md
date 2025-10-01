@@ -24,3 +24,12 @@ O formato é baseado no guia '[Mantenha um Changelog](https://keepachangelog.com
 - **Correções**
 
 - **Segurança**
+
+## [0.1.0] - 2025-09-30
+
+- **Adições Menores**
+    - [X] Instalar e configurar o Laravel.
+    - [X] Configurar o controle de versão e repositório.
+    - [X] Criar arquivos de descrição do projeto (README.md e CHANGELOG.md).
+    - [X] Instalar ferramentas de analise estática e formatação de código.
+    - [X] Instalar e configurar o Filament.
